@@ -1,6 +1,6 @@
 # The Crazy Game — Board Layout Reference (v2)
 
-**Status: Updated for the Crazy River redesign.** The Mud Pond Loop, Crazy Beach Loop, Bridge, Sharky Shores, and all Smiley/Frowny/Portal/Escape Box positions outside the Crazy River area are unchanged and remain cross-validated against the Master Rules Reference. Segments 5, 6a, and 6b below have been rebuilt to reflect the new Crazy River Junction, the one-way Crazy River path, and its three Crazy Coin Spaces — see the Master Rules Reference, Section 13, and changelog item #52, for the full mechanical rundown.
+**Status: Updated for the Crazy River redesign, and again for the December changes** (Swap space moved to 3 spaces before the Junction; Crazy River's sixth space is now a Life Preserver space, its 13th space is now a (−1) space, and a fourth Crazy Coin space was added after the second (−1) space; the last space before the Castle is now the Dark Vortex). **Earlier status:** Updated for the Crazy River redesign. The Mud Pond Loop, Crazy Beach Loop, Bridge, Sharky Shores, and all Smiley/Frowny/Portal/Escape Box positions outside the Crazy River area are unchanged and remain cross-validated against the Master Rules Reference. Segments 5, 6a, and 6b below have been rebuilt to reflect the new Crazy River Junction, the one-way Crazy River path, and its Crazy Coin Spaces — see the Master Rules Reference, Section 13, and changelog item #52, for the full mechanical rundown.
 
 **Legend:** B = Blank · S = Star · LP = Life Preserver · M = Mud · (−1) = Lose LP space · CC = Crazy Coin space · Smiley/Frowny numbers reflect board order of their *origin* (send) space, independently numbered per type.
 
@@ -25,16 +25,16 @@ Start → B, B, B, B, S, **Smiley 1 (send)**, B, LP, B, B, M → **[Junction: St
 **Important: this Portal is not a mandatory checkpoint.** Both branches' independent numbering ends at this same space, but like any other space, the Portal only triggers if a roll lands a player exactly on it (Section 11). Most rolls will overshoot it — those players simply continue straight into Segment 5 below, on the single already-merged path, without ever teleporting. Only a player who lands exactly on this space gets sent immediately to Checkered Portal #2 (Segment 7).
 
 ### Segment 5 — Continuing past Checkered Portal #1's space (for players who don't land exactly on it) to the Crazy River Junction
-M, B, B, S, B *(shared space: **Smiley 4 entry** + **Frowny 2 entry**)*, LP, B, **[Swap space]**, B → **[Crazy River Junction]**
+M, B, B, S, B *(shared space: **Smiley 4 entry** + **Frowny 2 entry**)*, LP, **[Swap space]**, B, B → **[Crazy River Junction]**  *(the Swap space sits 3 spaces before the Junction)*
 
 **The Crazy River Junction is not a fork.** Every player passes through or lands on it, and routing is fully automatic based on Life Preserver count — no player choice, no roll requirement. It's also a standard Life Preserver space: landing exactly on it grants a Life Preserver first, before routing is applied. See Master Rules Reference, Section 13, for the full mechanic.
 
 ### Segment 6a — Crazy River (Section 13) — one-way, automatic entry with ≥1 Life Preserver
-B, B, LP, S, B, (−1), B, **CC**, **CC**, **CC**, B, B, LP, B, S, B, (−1), B, B → *(steps out of Crazy River back onto the main track, at the same convergence point Segment 6b ends at — that space is itself a Life Preserver space)*
+B, B, LP, S, B, LP, B, **CC**, **CC**, **CC**, B, B, (−1), B, S, B, (−1), **CC**, B → *(steps out of Crazy River back onto the main track, at the same convergence point Segment 6b ends at — that space is itself a Life Preserver space)*
 
-19 spaces total. All spaces except the three CC spaces are water for Life Preserver purposes — this includes both Stars and both Life Preserver spaces within Crazy River, not just the (−1) spaces. The three CC spaces are dry.
+19 spaces total. All 19 spaces are water for Life Preserver purposes — this includes both Stars, both Life Preserver spaces, and the four CC spaces (which sit in the river and carry their own coin action), not just the (−1) spaces.
 
-*Note: the Crazy Coin Stack (the physical card deck players draw from) sits physically between Crazy River and the main path — this is the shared draw pile, separate from the three CC board spaces themselves.*
+*Note: the Crazy Coin Stack (the physical card deck players draw from) sits physically between Crazy River and the main path — this is the shared draw pile, separate from the four CC board spaces themselves.*
 
 ### Segment 6b — Main path (automatic route for players with 0 Life Preservers at the Junction)
 B, M, B, **Fish Pond**, **Spiral Portal #1**, B, S, M, B *(**Smiley 1 entry**)*, B, LP *(convergence — same space as Segment 6a's end)*
@@ -44,7 +44,9 @@ B, M, B, **Fish Pond**, **Spiral Portal #1**, B, S, M, B *(**Smiley 1 entry**)*,
 
 ### Segment 8 — Sharky Shores to Castle (Section 7)
 *(Stepping-stone spaces function as normal Blank spaces, just visually distinct)*
-B, B, **Frowny 4 (send)**, (−1), **Frowny 5 (send)**, (−1), B, Whirlpool, Whirlpool, Whirlpool → **CASTLE**
+B, B, **Frowny 4 (send)**, (−1), **Frowny 5 (send)**, (−1), B, Whirlpool, Whirlpool, **Dark Vortex** → **CASTLE**
+
+**The Dark Vortex is the last space before the Castle** (the last space before the Castle). Landing exactly on it sinks a player no matter what they hold, even a Golden Life Preserver — see Master Rules Reference, Section 7.
 
 ---
 

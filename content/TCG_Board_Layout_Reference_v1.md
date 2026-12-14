@@ -46,7 +46,7 @@ B, M, B, **Fish Pond**, **Spiral Portal #1**, B, S, M, B *(**Smiley 1 entry**)*,
 *(Stepping-stone spaces function as normal Blank spaces, just visually distinct)*
 B, B, **Frowny 4 (send)**, (−1), **Frowny 5 (send)**, (−1), B, Whirlpool, Whirlpool, **Dark Vortex** → **CASTLE**
 
-**The Dark Vortex is the last space before the Castle** (the last space before the Castle). Landing exactly on it sinks a player no matter what they hold, even a Golden Life Preserver — see Master Rules Reference, Section 7.
+**The Dark Vortex is the last space before the Castle.** Landing exactly on it sinks a player no matter what they hold, even a Golden Life Preserver; they hand every Life Preserver and Crazy Coin to the next player and re-emerge at Crazy Beach with nothing (taking the usual pickup if a Life Preserver is there) — see Master Rules Reference, Section 7.
 
 ---
 
